@@ -1,0 +1,12 @@
+applications:
+  - name: ai-integration-backend
+    memory: 512M
+    disk_quota: 1G
+    instances: 1
+    buildpacks:
+      - nodejs_buildpack      # Change to java_buildpack, python_buildpack, etc.
+    path: .
+    command: node server.js   # Your app start command
+    env:
+      NODE_ENV: development
+   
